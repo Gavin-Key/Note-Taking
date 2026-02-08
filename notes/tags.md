@@ -1,0 +1,44 @@
+# Tags
+
+- Agent-based Programming
+- AI Implementation Challenges
+- Anthropic Constitution
+- Architectural Failure
+- Artificial Intelligence
+- Autonomous Coding Agents
+- Autonomy in AI Governance
+- Bottleneck Economy
+- Chain-of-Thought Prompting
+- Claude
+- Claude Model
+- Code Completion
+- Code Complexity
+- Code Generation Tools
+- Coding Workflow
+- Cognitive Constraints
+- Cognizant Research
+- Conversation Routing
+- Excel Embedding
+- GPT-4 Evaluation
+- Human Engineering
+- Human-Machine Interaction
+- Language Models
+- Language-Agnostic Libraries
+- Long Cat Lab
+- Loop-based Systems
+- Machine Learning
+- Natural Language Processing
+- Open-Source Research
+- OpenCode Interface
+- Philosophy Of AI
+- Railway (Serverless Deployment)
+- React
+- React Server Components
+- Reasoning Benchmarks
+- Retrieval-Augmented Writing
+- Specification-Driven Development
+- Specification-Driven Development.
+- Specifications-Driven Development
+- Testing Frameworks
+- Ubiquitous Abundance Narrative
+- Value Capture in AI

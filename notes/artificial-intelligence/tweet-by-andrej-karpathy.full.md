@@ -1,0 +1,1 @@
+A few random notes from claude coding quite a bit last few weeks.Coding workflow. Given the latest lift in LLM coding capability, like many others I rapidly went from about 80% manual+autocomplete coding and 20% agents in November to 80% agent coding and 20% edits+touchups in…&mdash; Andrej Karpathy (@karpathy) January 26, 2026
